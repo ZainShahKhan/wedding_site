@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahil & Zain | Wedding Invitation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-cream text-gray-900 overflow-x-hidden">
+
+    <!-- Floral Frame -->
+    <div class="floral-frame">
+        <img src="assets/flower-top-left.png" class="flower top-left" alt="Top Left Flower">
+        <img src="assets/flower-top-right.png" class="flower top-right" alt="Top Right Flower">
+        <img src="assets/flower-bottom-left.png" class="flower bottom-left" alt="Bottom Left Flower">
+        <img src="assets/flower-bottom-right.png" class="flower bottom-right" alt="Bottom Right Flower">
+    </div>
+
+    <!-- Section 1: The Invitation -->
+    <section id="invitation" class="relative min-h-screen flex items-center justify-center text-center px-6 bg-royal-red">
+        <div class="absolute inset-0 opacity-30 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="relative z-10 max-w-3xl animate-reveal">
+            <p class="text-gold text-xl md:text-3xl font-serif-title mb-6 tracking-[0.3em] uppercase">Invitation</p>
+            <div class="bg-royal-red p-6 md:p-8 rounded-xl mb-8 shadow-xl">
+                <h1 class="text-white text-3xl md:text-5xl font-serif-title leading-relaxed">
+                    Mr & Mrs Asher Shah Khan, <br>
+                    <span class="text-gold">Mr & Mrs Syed Abu Tufail</span> <br>
+                    invite you to celebrate the union of
+                </h1>
+            </div>
+            <div class="mb-12">
+                <h2 class="text-white text-7xl md:text-9xl font-cursive">Mahil & Zain</h2>
+            </div>
+            <div class="animate-bounce text-gold text-4xl mt-10">↓</div>
+        </div>
+    </section>
+
+    <!-- Section 2: The Shalima -->
+    <section id="shalima" class="relative flex items-center justify-center px-6 overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/white-diamond.png')] opacity-50"></div>
+        <div class="relative z-10 text-center max-w-2xl animate-slide-up">
+            <h2 class="text-5xl font-serif-title text-royal-red mb-8">The Shalima</h2>
+            <div class="monogram-container">
+                <h3 class="monogram-size font-cursive text-gold">M & Z</h3>
+                <p class="text-xl font-serif-title tracking-widest">MAHIL & ZAIN</p>
+            </div>
+            <p class="mt-12 text-lg md:text-xl text-gray-600 italic max-w-md mx-auto leading-relaxed">
+                "Join us as we begin our journey of love and togetherness."
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 3: Venue Details -->
+    <section id="venue" class="relative min-h-screen flex items-center justify-center px-6 bg-royal-red text-white pt-20">
+        <div class="max-w-4xl mx-auto text-center w-full">
+            <h2 class="v-d-heading text-5xl font-serif-title text-gold mb-7">Venue & Details</h2>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center text-left">
+                <div class="space-y-6">
+                    <h3 class="text-3xl font-serif-title text-gold">The Eight Marquee</h3>
+                    <p class="text-xl">Creek Club, DHA Karachi Phase VIII</p>
+                    <p class="text-gray-300">Zone A, Phase 8, Defence Housing Authority, Karachi</p>
+                    <a href="https://maps.app.goo.gl/ZuP5uWTQa3eSJWnw5" target="_blank" class="inline-block px-8 py-4 bg-gold text-royal-red font-bold rounded-full hover:bg-yellow-500 transition-all transform hover:scale-105 shadow-lg">
+                        Open in Google Maps
+                    </a>
+                </div>
+
+                <div class="flex flex-col items-center justify-center bg-white/80 backdrop-blur-md p-8 rounded-3xl shadow-2xl">
+                    <p class="text-2xl font-bold text-gray-900 mb-4">January 24th | 8:00 PM Start</p>
+                    <div id="countdown" class="text-xl md:text-3xl font-bold text-royal-red mb-6 flex justify-center gap-4">
+                        <!-- JS will inject countdown here -->
+                    </div>
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https://maps.app.goo.gl/ZuP5uWTQa3eSJWnw5" alt="Venue QR Code" class="w-48 h-48 mb-4">
+                    <p class="text-gray-900 font-bold text-lg">Scan for Directions</p>
+                    <p class="text-gray-500 text-sm">Quick access to venue location</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center bg-black text-gold/60 text-sm uppercase tracking-widest">
+        <p>&copy; 2027 Mahil & Zain's Wedding</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
